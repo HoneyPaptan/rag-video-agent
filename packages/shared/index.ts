@@ -1,1 +1,1 @@
-export const ping = "pinged from shared";
+export * from "./schemas/common"
