@@ -1,0 +1,13 @@
+{
+  "name": "@rag/server",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@rag/shared": "workspace:*"
+  },
+  "scripts": {
+    "dev:api": "bun run --watch src/api.ts",
+    "dev:worker": "bun run --watch src/worker.ts"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name" : "rag-video-agent",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"]
+}
